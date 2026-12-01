@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/home.css" />
   <style>
     .projects {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -149,11 +150,20 @@
         <a href="#notes">Notes</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+      </button>
     </header>
 
     <div class="hero">
       <section class="hero-card" aria-labelledby="hero-title">
-        <div class="eyebrow"><span class="dot"></span> Software engineer · Maltese · Seattle-based</div>
+        <p class="eyebrow">Software engineer · Seattle, WA</p>
         <h1 id="hero-title"><span class="gradient-text">Useful little things</span> for the web.</h1>
         <p class="intro">I'm a Maltese software engineer based in Seattle (and occasionally Malta and Slovakia). I build payments software by day and practical internet projects by night. Football, wine, rentals, and simple tools that just work.</p>
         <p class="intro">I also enjoy photography, cooking, discovering wine, and collecting mechanical watches. When I'm not doing that, I'm probably travelling with Frederika, pretending I know how to play guitar and chess, or hanging out with Gaston, my lovable French bulldog.</p>
@@ -164,62 +174,33 @@
         </div>
       </section>
 
-      <aside class="side-stack" aria-label="About Michael Camilleri">
-        <section class="side-card">
-          <h2>A home base.</h2>
-          <p>This is a place for the things I build, the places I care about, and the occasional note worth writing down.</p>
-          <div class="stats" aria-label="Highlights">
-            <div class="stat">
-              <strong>20+</strong>
-              <span>years coding</span>
-              <span class="stat-sub">Java · Payments · Travel</span>
-            </div>
-            <div class="stat">
-              <strong>3</strong>
-              <span>places I call home</span>
-              <span class="stat-sub">Malta · Seattle · Slovakia</span>
-            </div>
-          </div>
-        </section>
-
-        <section class="side-card">
-          <h2>Current interests.</h2>
-          <ul class="signal-list">
-            <li>Small, focused software with clean interfaces</li>
-            <li>Football tools for organizers and fans</li>
-            <li>Making wine collections enjoyable to manage</li>
-            <li>Elegant websites for independent vacation rental hosts</li>
-          </ul>
-        </section>
-
-        <section class="side-card photo-card" aria-label="Gaston at a beer garden in Munich">
-          <img src="images/gaston.jpg" alt="Gaston the French bulldog sitting next to a Hofbräuhaus beer stein at a Munich beer garden" />
-          <p class="photo-caption">Gaston · Munich · 2023</p>
-        </section>
-      </aside>
+      <figure class="photo-card">
+        <img src="images/gaston.jpg" width="800" height="735" alt="Gaston the French bulldog sitting next to a Hofbräuhaus beer stein at a Munich beer garden" />
+        <figcaption class="photo-caption">Gaston · Munich · 2023</figcaption>
+      </figure>
     </div>
 
-    <section id="projects" class="reveal delay-1" aria-labelledby="projects-title">
+    <section id="projects" aria-labelledby="projects-title">
       <div class="section-title">
         <h2 id="projects-title">Projects.</h2>
       </div>
       <div class="projects">
-        <a class="project-card reveal-item" style="--reveal-delay: 60ms" href="https://fielderic.com/" target="_blank" rel="noopener noreferrer">
+        <a class="project-card" href="https://fielderic.com/" target="_blank" rel="noopener noreferrer">
           <h3>Field Eric</h3>
           <p>A social football app for organizers who need a few more players and players who want a casual match.</p>
           <span>Visit fielderic.com</span>
         </a>
-        <a class="project-card reveal-item" style="--reveal-delay: 120ms" href="https://sideways.wine/" target="_blank" rel="noopener noreferrer">
+        <a class="project-card" href="https://sideways.wine/" target="_blank" rel="noopener noreferrer">
           <h3>Sideways</h3>
           <p>A personal wine cellar app for keeping track of bottles, storage, tasting notes, and what to drink next.</p>
           <span>Visit sideways.wine</span>
         </a>
-        <a class="project-card reveal-item" style="--reveal-delay: 180ms" href="https://pagesforrentals.com/" target="_blank" rel="noopener noreferrer">
+        <a class="project-card" href="https://pagesforrentals.com/" target="_blank" rel="noopener noreferrer">
           <h3><span style="font-weight:600">Pages</span><span style="font-weight:400">for</span><span style="font-weight:600">Rentals</span></h3>
           <p>Elegant property websites for hosts who want more trust, more control, and more direct bookings.</p>
           <span>Visit pagesforrentals.com</span>
         </a>
-        <a class="project-card reveal-item" style="--reveal-delay: 240ms" href="https://implementeurs.com/" target="_blank" rel="noopener noreferrer">
+        <a class="project-card" href="https://implementeurs.com/" target="_blank" rel="noopener noreferrer">
           <h3>Implementeurs</h3>
           <p>The little software umbrella for experiments, web products, and useful things that deserve to exist.</p>
           <span>Visit implementeurs.com</span>
@@ -227,12 +208,13 @@
       </div>
     </section>
 
-    <section id="notes" class="reveal delay-2" aria-labelledby="notes-title">
+    <section id="notes" aria-labelledby="notes-title">
       <div class="section-title">
         <h2 id="notes-title">Notes.</h2>
+        <a class="archive-link" href="/notes/">All notes</a>
       </div>
       <div class="notes-list">
-        <a href="notes/have-dog-will-travel/" class="note-card reveal-item" style="--reveal-delay: 60ms">
+        <a href="notes/have-dog-will-travel/" class="note-card">
           <div class="note-card-top">
             <span style="display:flex;gap:8px;flex-wrap:wrap;">
               <span class="tag">Travel</span>
@@ -242,9 +224,8 @@
           </div>
           <h3>Have dog, will travel</h3>
           <p>Ten years, ten countries, and an unreasonable amount of luggage.</p>
-          <span class="note-read">Read note →</span>
         </a>
-        <a href="notes/mildly-eccentric-and-rather-cool/" class="note-card reveal-item" style="--reveal-delay: 120ms">
+        <a href="notes/mildly-eccentric-and-rather-cool/" class="note-card">
           <div class="note-card-top">
             <span style="display:flex;gap:8px;flex-wrap:wrap;">
               <span class="tag">Watches</span>
@@ -254,9 +235,8 @@
           </div>
           <h3>Mildly eccentric and rather cool</h3>
           <p>How I ended up collecting mechanical watches, and why the ones that matter most are rarely the most expensive.</p>
-          <span class="note-read">Read note →</span>
         </a>
-        <a href="notes/two-overflowing-coolers-and-a-spreadsheet/" class="note-card reveal-item" style="--reveal-delay: 180ms">
+        <a href="notes/two-overflowing-coolers-and-a-spreadsheet/" class="note-card">
           <div class="note-card-top">
             <span style="display:flex;gap:8px;flex-wrap:wrap;">
               <span class="tag">Wine</span>
@@ -266,9 +246,8 @@
           </div>
           <h3>Two overflowing coolers and a spreadsheet</h3>
           <p>How a growing wine collection turned a useful Google Sheet into a small piece of software.</p>
-          <span class="note-read">Read note →</span>
         </a>
-        <a href="notes/when-ai-becomes-a-workflow/" class="note-card reveal-item" style="--reveal-delay: 240ms">
+        <a href="notes/when-ai-becomes-a-workflow/" class="note-card">
           <div class="note-card-top">
             <span style="display:flex;gap:8px;flex-wrap:wrap;">
               <span class="tag">AI</span>
@@ -278,9 +257,8 @@
           </div>
           <h3>When AI Becomes a Workflow</h3>
           <p>A cocktail project, a custom content tool, and the AI-assisted loop that made it possible.</p>
-          <span class="note-read">Read note →</span>
         </a>
-        <a href="notes/field-eric-again/" class="note-card reveal-item" style="--reveal-delay: 300ms">
+        <a href="notes/field-eric-again/" class="note-card">
           <div class="note-card-top">
             <span style="display:flex;gap:8px;flex-wrap:wrap;">
               <span class="tag">Football</span>
@@ -290,9 +268,8 @@
           </div>
           <h3>Field Eric, again</h3>
           <p>A personal note on Field Eric, a small football app I've kept coming back to for years.</p>
-          <span class="note-read">Read note →</span>
         </a>
-        <a href="notes/pagesforrentals/" class="note-card reveal-item" style="--reveal-delay: 360ms">
+        <a href="notes/pagesforrentals/" class="note-card">
           <div class="note-card-top">
             <span style="display:flex;gap:8px;flex-wrap:wrap;">
               <span class="tag">Rentals</span>
@@ -302,12 +279,11 @@
           </div>
           <h3>Two apartments and an empty calendar</h3>
           <p>A rental in Malta, a quiet winter calendar, and the parts of the business worth controlling.</p>
-          <span class="note-read">Read note →</span>
         </a>
       </div>
     </section>
 
-    <section id="contact" class="contact reveal delay-3" aria-label="Contact">
+    <section id="contact" class="contact" aria-label="Contact">
       <div>
         <strong>Say hello.</strong>
         <span>Best for projects, collaboration, or anything that should not live in a LinkedIn DM.</span>
@@ -331,35 +307,10 @@
             <path d="M20.447 20.452H17.21v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.984V9h3.105v1.561h.044c.432-.82 1.49-1.684 3.066-1.684 3.279 0 3.884 2.158 3.884 4.966v6.609zM5.337 7.433a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zm1.554 13.019H3.782V9h3.109v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
           </svg>
         </a>
-        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">
-          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
-          </svg>
-        </button>
       </span>
     </footer>
   </main>
   <script>
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const revealElements = document.querySelectorAll('.reveal');
-    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-      revealElements.forEach((element) => element.classList.add('is-visible'));
-    } else {
-      const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.16 });
-      revealElements.forEach((element) => revealObserver.observe(element));
-    }
-
     const themeToggle = document.getElementById('themeToggle');
     if (themeToggle) {
       const html = document.documentElement;
