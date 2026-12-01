@@ -3,3 +3,12 @@
 
 /trips/santa-cruz-dec-2026/*
   X-Robots-Tag: noindex, nofollow
+
+/trips
+  X-Robots-Tag: noindex, nofollow
+
+/trips/
+  X-Robots-Tag: noindex, nofollow
+
+/trips/index.html
+  X-Robots-Tag: noindex, nofollow
