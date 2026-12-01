@@ -1,0 +1,139 @@
+.hero {
+  grid-template-columns: minmax(0, 1.42fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(26px, 5vw, 70px);
+  margin: 0 0 clamp(48px, 7vw, 84px);
+}
+
+.hero-card {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  background: none;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  animation: none;
+}
+
+.hero-card::before {
+  content: none;
+}
+
+.hero .eyebrow {
+  margin-top: 0;
+  margin-bottom: 18px;
+  padding: 6px 11px;
+  gap: 8px;
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .09em;
+}
+
+.hero .eyebrow .dot {
+  width: 6px;
+  height: 6px;
+}
+
+.hero h1 {
+  max-width: 13ch;
+  font-size: clamp(2.75rem, 6.8vw, 5rem);
+  line-height: .99;
+  letter-spacing: -.07em;
+}
+
+.hero .gradient-text {
+  display: inline;
+  animation: none;
+}
+
+.hero .intro {
+  max-width: 53ch;
+  margin-top: 20px;
+  font-size: 1.0625rem;
+  letter-spacing: normal;
+}
+
+.hero .intro + .intro {
+  margin-top: 10px;
+}
+
+.hero-actions {
+  margin-top: 24px;
+}
+
+.hero .photo-card {
+  position: relative;
+  margin: 0;
+  min-height: 0;
+  max-height: none;
+  border-radius: 22px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.hero .photo-card img {
+  height: auto;
+  aspect-ratio: 800 / 735;
+}
+
+.hero .photo-caption {
+  position: static;
+  padding: 9px 14px;
+  background: none;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+[data-theme="dark"] .hero .button.primary {
+  color: #0f172a;
+}
+
+@media (max-width: 880px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .75fr);
+  }
+}
+
+@media (max-width: 680px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero .photo-card {
+    width: min(100%, 420px);
+  }
+}
+
+.projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 0;
+  border-radius: 20px;
+  box-shadow: none;
+}
+
+.project-card h3 {
+  max-width: calc(100% - 56px);
+}
+
+.project-card > span {
+  margin-top: auto;
+  color: var(--blue-deep);
+}
+
+.project-card:nth-child(3)::after { background-image: url('/images/icon-house.svg'); }
+.project-card:nth-child(4)::after { background-image: url('/images/icon-terminal.svg'); }
+
+@media (max-width: 680px) {
+  .projects {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
