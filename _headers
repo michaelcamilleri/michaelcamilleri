@@ -12,3 +12,6 @@
 
 /trips/index.html
   X-Robots-Tag: noindex, nofollow
+
+/trips/sun.svg
+  X-Robots-Tag: noindex, nofollow
