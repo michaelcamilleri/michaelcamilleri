@@ -24,6 +24,16 @@
 .hero .eyebrow {
   margin-top: 0;
   margin-bottom: 18px;
+  padding: 6px 11px;
+  gap: 8px;
+  font-size: .6875rem;
+  font-weight: 600;
+  letter-spacing: .09em;
+}
+
+.hero .eyebrow .dot {
+  width: 6px;
+  height: 6px;
 }
 
 .hero h1 {
@@ -94,5 +104,36 @@
 
   .hero .photo-card {
     width: min(100%, 420px);
+  }
+}
+
+.projects {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 0;
+  border-radius: 20px;
+  box-shadow: none;
+}
+
+.project-card h3 {
+  max-width: calc(100% - 56px);
+}
+
+.project-card > span {
+  margin-top: auto;
+  color: var(--blue-deep);
+}
+
+.project-card:nth-child(3)::after { background-image: url('/images/icon-house.svg'); }
+.project-card:nth-child(4)::after { background-image: url('/images/icon-terminal.svg'); }
+
+@media (max-width: 680px) {
+  .projects {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
