@@ -23,8 +23,6 @@
 
   const playIcon = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   const pauseIcon = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
-  const volumeIcon = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></svg>';
-  const mutedIcon = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM16 9l6 6m0-6-6 6"/></svg>';
 
   function mountPlayer() {
     const player = document.createElement('section');
@@ -40,25 +38,12 @@
         </div>
         <input class="note-audio-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Playback position" disabled>
         <p class="note-audio-status" role="status"></p>
-      </div>
-      <div class="note-audio-options">
-        <select class="note-audio-speed" aria-label="Playback speed">
-          <option value="0.75">0.75×</option>
-          <option value="1" selected>1×</option>
-          <option value="1.25">1.25×</option>
-          <option value="1.5">1.5×</option>
-          <option value="1.75">1.75×</option>
-          <option value="2">2×</option>
-        </select>
-        <button class="note-audio-mute" type="button" aria-label="Mute narration">${volumeIcon}</button>
       </div>`;
 
     const audio = player.querySelector('audio');
     const play = player.querySelector('.note-audio-play');
     const seek = player.querySelector('.note-audio-seek');
     const time = player.querySelector('.note-audio-time');
-    const speed = player.querySelector('.note-audio-speed');
-    const mute = player.querySelector('.note-audio-mute');
     const status = player.querySelector('.note-audio-status');
 
     const syncTime = () => {
@@ -76,11 +61,6 @@
       play.innerHTML = playing ? pauseIcon : playIcon;
       play.setAttribute('aria-label', playing ? 'Pause narration' : 'Play narration');
     };
-    const syncMute = () => {
-      const silent = audio.muted || audio.volume === 0;
-      mute.innerHTML = silent ? mutedIcon : volumeIcon;
-      mute.setAttribute('aria-label', silent ? 'Unmute narration' : 'Mute narration');
-    };
     play.addEventListener('click', async () => {
       if (!audio.paused && !audio.ended) {
         audio.pause();
@@ -90,7 +70,6 @@
       try {
         if (audio.error) audio.load();
         if (audio.ended) audio.currentTime = 0;
-        audio.playbackRate = Number(speed.value);
         await audio.play();
       } catch (error) {
         if (error.name !== 'AbortError') status.textContent = 'Could not play the narration. Please try again.';
@@ -101,17 +80,8 @@
       if (!seek.disabled) audio.currentTime = Number(seek.value);
       syncTime();
     });
-    speed.addEventListener('change', () => {
-      audio.defaultPlaybackRate = Number(speed.value);
-      audio.playbackRate = Number(speed.value);
-    });
-    mute.addEventListener('click', () => {
-      if (audio.volume === 0) audio.volume = 1;
-      audio.muted = !audio.muted;
-    });
     ['loadedmetadata', 'durationchange', 'timeupdate', 'seeked', 'emptied'].forEach(event => audio.addEventListener(event, syncTime));
     ['play', 'playing', 'pause', 'ended'].forEach(event => audio.addEventListener(event, syncPlay));
-    audio.addEventListener('volumechange', syncMute);
     audio.addEventListener('playing', () => { status.textContent = ''; });
     audio.addEventListener('error', () => {
       status.textContent = 'Narration unavailable. Please try again.';
@@ -123,7 +93,6 @@
     meta.after(player);
     article.classList.add('has-narration');
     syncTime();
-    syncMute();
   }
 
   fetch(source.href, { method: 'HEAD', cache: 'no-cache' })
