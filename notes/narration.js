@@ -31,7 +31,7 @@
     player.className = 'note-audio';
     player.setAttribute('aria-label', 'Note narration');
     player.innerHTML = `
-      <audio preload="none"></audio>
+      <audio preload="metadata"></audio>
       <button class="note-audio-play" type="button" aria-label="Play narration">${playIcon}</button>
       <div class="note-audio-main">
         <div class="note-audio-heading">
