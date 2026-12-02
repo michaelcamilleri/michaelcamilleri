@@ -1,0 +1,4 @@
+/trips https://travel.michaelcamilleri.net/ 301!
+/trips/* https://travel.michaelcamilleri.net/:splat 301!
+/trip https://travel.michaelcamilleri.net/ 301!
+/trip/* https://travel.michaelcamilleri.net/:splat 301!
