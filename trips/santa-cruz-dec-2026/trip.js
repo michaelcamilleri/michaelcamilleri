@@ -8,16 +8,16 @@ const places = [
   ['capitola', 'Capitola Village', 'Colorful seaside houses, independent shops and a waterfront stroll. A Sunday morning stop on either plan.', 'Capitola Village Capitola CA'],
   ['bridges', 'Natural Bridges State Beach', 'Sea arch and seasonal monarchs. The park closes at sunset.', 'Natural Bridges State Beach Santa Cruz', 'https://www.parks.ca.gov/?page_id=541'],
   ['west-cliff', 'West Cliff Drive', 'Coastal promenade and surfing views. Try the Steamer Lane overlook for surfing views.', 'Steamer Lane Santa Cruz CA'],
-  ['bad-animal', 'Bad Animal', 'Independent bookshop, wine bar and dinner candidate. Check the restaurant’s current service and menu.', 'Bad Animal Santa Cruz', 'https://www.badanimalbooks.com/'],
-  ['avanti', 'Avanti', 'Seasonal Italian cooking on the Westside. A Saturday dinner candidate. Check the menu, hours and availability.', 'Avanti Restaurant Santa Cruz', 'https://www.avantisantacruz.com/'],
-  ['venus', 'Venus Spirits Cocktails & Kitchen | Westside', 'Booked for Saturday, December 12 at 12:30 pm for two, in the indoor dining room. Craft cocktails and Californian food at 200 High Road.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside'],
-  ['outlets', 'San Francisco Premium Outlets', 'Sunday’s Livermore stop. Use the directory and deals links to plan your round of shops.', '2774 Livermore Outlets Drive Livermore CA', 'https://www.premiumoutlets.com/outlet/san-francisco/stores']
+  ['boardwalk', 'Boardwalk Winter Wonderland', 'Holiday lights and festive decorations at the Santa Cruz Beach Boardwalk. Saturday, December 12, noon–7 pm. Free admission.', 'Santa Cruz Beach Boardwalk Santa Cruz CA', 'https://beachboardwalk.com/winter-wonderland/'],
+  ['mentone', 'Mentone', 'David Kinch’s French and Italian Riviera-inspired restaurant at 174 Aptos Village Way. Booked for two on Saturday, December 12 at 7:45 pm.', '174 Aptos Village Way Aptos CA', 'https://www.mentonerestaurant.com/'],
+  ['alley-oop', 'The Alley-Oop', 'Intimate New Orleans-inspired cocktail lounge at 320 Cedar Street, off Jazz Alley. Approximately 20–25 minutes on foot from Hotel Paradox. Open nightly 5 pm–midnight.', 'The Alley-Oop 320 Cedar Street Santa Cruz CA', 'https://www.jazzalleylounge.com/'],
+  ['venus', 'Venus Spirits Cocktails & Kitchen | Westside', 'Booked for Saturday, December 12 at 12:30 pm for two, in the indoor dining room. Craft cocktails and Californian food at 200 High Road.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside']
 ];
 const windsor = maps('Windsor CA');
 const arrival = maps('Santa Cruz CA');
 const sunset = ['4:30 pm', 'Sunset by the beach or wharf (4:52 pm)'];
-const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', null, 'Holiday lights and festive stroll; open until 7 pm'];
-const cocktails = ['9:30 pm', 'Optional cocktails', null, 'Venue to choose'];
+const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', '#boardwalk', 'Holiday lights and festive stroll; open until 7 pm'];
+const cocktails = ['10:00 pm', 'Cocktails at The Alley-Oop', '#alley-oop', 'Optional · 20–25 minutes on foot from the hotel. Alternatively, Solaire Bar at Hotel Paradox is open until 11 pm.'];
 const sundayAfternoon = [
   ['10:15 am', 'Check out and depart', '#hotel'],
   ['Noon', 'Livermore outlets', '#shopping'],
@@ -40,7 +40,7 @@ const plans = [
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
         ['4:00 pm', 'Check in at Hotel Paradox', '#hotel', 'If running late, head straight to the waterfront and check in later'],
         sunset, winterWonderland,
-        ['7:45 pm', 'Dinner', '#bad-animal', 'Bad Animal or Avanti are candidates'],
+        ['7:45 pm', 'Dinner at Mentone', '#mentone', 'Booked for two'],
         cocktails
       ]],
       ['Sunday', 'December 13', [
@@ -68,7 +68,7 @@ const plans = [
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
         ['3:30 pm', 'Relax at Hotel Paradox or explore downtown', '#hotel'],
         sunset, winterWonderland,
-        ['7:45 pm', 'Dinner', '#avanti', 'Avanti or Bad Animal are candidates'],
+        ['7:45 pm', 'Dinner at Mentone', '#mentone', 'Booked for two'],
         cocktails
       ]],
       ['Sunday', 'December 13', [
@@ -80,21 +80,20 @@ const plans = [
   }
 ];
 const shopping = [
-  ['BOSS', 'Charcoal wool suit'],
-  ['Ferragamo', 'Black leather Oxfords or classic loafers'],
-  ['Zegna', 'Understated wool trousers or knitwear'],
-  ['Tod’s', 'Dark brown suede loafers'],
-  ['Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount'],
-  ['Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics'],
-  ['Max Mara', 'Wool coats, elegant tailoring and knitwear'],
-  ['Sandro and Maje', 'Parisian dresses, jackets and smart-casual pieces'],
-  ['Stuart Weitzman', 'Boots, elegant heels and leather shoes'],
-  ['Furla', 'Italian leather handbags'],
-  ['Gucci', 'Leather goods, loafers and understated accessories'],
-  ['Jimmy Choo', 'Elegant heels, evening shoes and boots'],
-  ['Prada', 'Shoes, bags and clothing for both of us'],
-  ['Longchamp', 'Everyday handbags and travel bags'],
-  ['Zwilling and Le Creuset', 'Optional cookware browse']
+  ['BOSS', 'Charcoal wool suit', 'For him'],
+  ['Ferragamo', 'Black leather Oxfords or classic loafers', 'For him'],
+  ['Zegna', 'Understated wool trousers or knitwear', 'For him'],
+  ['Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount', 'For him'],
+  ['Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics', 'For him'],
+  ['Max Mara', 'Wool coats, elegant tailoring and knitwear', 'For her'],
+  ['Sandro and Maje', 'Parisian dresses, jackets and smart-casual pieces', 'For her'],
+  ['Stuart Weitzman', 'Boots, elegant heels and leather shoes', 'For her'],
+  ['Furla', 'Italian leather handbags', 'For her'],
+  ['Gucci', 'Leather goods, loafers and understated accessories', 'For both'],
+  ['Jimmy Choo', 'Elegant heels, evening shoes and boots', 'For her'],
+  ['Prada', 'Shoes, bags and clothing for both of us', 'For both'],
+  ['Longchamp', 'Everyday handbags and travel bags', 'For her'],
+  ['Zwilling and Le Creuset', 'Optional cookware browse', 'For both']
 ];
 
 for (const {id, note, days} of plans) {
@@ -103,15 +102,15 @@ for (const {id, note, days} of plans) {
     <div class="days">${days.map(([day, date, entries]) => `
       <article class="day"><header><h3>${day}</h3><span>${date}</span></header>
       <ol class="timeline">${entries.map(([time, title, href, detail]) => `
-        <li><span class="time">${time}</span><div>${href ? `<a href="${href}">${title}</a>` : title}${detail ? `<small>${detail}</small>` : ''}</div></li>
+        <li><span class="time">${time}</span><div>${href ? `<a href="${href}"${/^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${title}</a>` : title}${detail ? `<small>${detail}</small>` : ''}</div></li>
       `).join('')}</ol></article>
     `).join('')}</div>`;
 }
 
 document.querySelector('#place-cards').innerHTML = places.map(([id, name, description, destination, official]) => `
   <article id="${id}" class="card"><h3>${name}</h3><p>${description}</p>
-  <div class="links"><a href="${maps(destination)}" aria-label="Directions to ${name}">Directions</a>
-  ${official ? `<a href="${official}" aria-label="Official website for ${name}">Official site</a>` : ''}</div></article>
+  <div class="links"><a href="${maps(destination)}" target="_blank" rel="noopener noreferrer" aria-label="Directions to ${name}">Directions</a>
+  ${official ? `<a href="${official}" target="_blank" rel="noopener noreferrer" aria-label="Official website for ${name}">Official site</a>` : ''}</div></article>
 `).join('');
 
 const tabs = Array.from(document.querySelectorAll('[role=tab]'));
@@ -134,6 +133,6 @@ tabs.forEach((tab, index) => {
   });
 });
 
-document.querySelector('#shopping-list').innerHTML = shopping.map(([name, detail]) => `
-  <li><strong>${name}</strong><small>${detail}</small></li>
+document.querySelector('#shopping-list').innerHTML = shopping.map(([name, detail, audience]) => `
+  <li><div class="store-heading"><strong>${name}</strong><span class="store-audience">${audience}</span></div><small>${detail}</small></li>
 `).join('');
