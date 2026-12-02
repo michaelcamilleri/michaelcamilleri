@@ -1,0 +1,22 @@
+name: Validate trip itineraries
+on:
+  pull_request:
+    paths:
+      - 'trips/**'
+      - '.github/workflows/validate-trips.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'trips/**'
+      - '.github/workflows/validate-trips.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node trips/shared/build.mjs --check
