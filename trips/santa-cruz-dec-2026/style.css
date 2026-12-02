@@ -47,11 +47,11 @@ figcaption{font-size:.875rem;color:var(--muted);text-align:right;margin-top:.32r
 .card:first-child{background:var(--green)}.card p{margin-top:.5rem;color:var(--muted)}
 .card:target{background:#ebe4d0}
 details{margin-top:1.2rem;padding:.8rem 0;border-block:1px solid var(--line)}summary{font-weight:700;cursor:pointer}details p{margin-top:.65rem}
-.shopping{background:var(--sand)}.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:0 1.5rem}
-.checklist li{border-top:1px solid #c9cfbf}.checklist label{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer;padding:.65rem 0}.checklist input{accent-color:var(--dark);width:1.1rem;height:1.1rem;flex:none;margin:.22rem 0 0}.checklist small{display:block;color:var(--muted);font-size:.875rem}
+.shopping{background:var(--sand)}.store-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:0 1.5rem}
+.store-list li{border-top:1px solid #c9cfbf;padding:.65rem 0}.store-list small{display:block;color:var(--muted);font-size:.875rem}
 .planning{padding-left:1.2rem;margin-bottom:0}.planning li{margin-bottom:.35rem}
 footer{background:var(--dark);color:#fffdf6;padding-block:1rem;font-size:.875rem}footer span{display:block;color:#dce7df}
-@media(min-width:740px){.wrap{width:min(100% - 4rem,1160px)}.hero{grid-template-columns:.86fr 1.14fr;gap:2.5rem;padding-block:3rem 2.15rem}.section{padding-block:3.5rem}.days{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{max-width:19rem;padding:.75rem 1.1rem}.callout{grid-template-columns:1fr 1fr}.checklist{grid-template-columns:1fr 1fr}}
+@media(min-width:740px){.wrap{width:min(100% - 4rem,1160px)}.hero{grid-template-columns:.86fr 1.14fr;gap:2.5rem;padding-block:3rem 2.15rem}.section{padding-block:3.5rem}.days{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button{max-width:19rem;padding:.75rem 1.1rem}.callout{grid-template-columns:1fr 1fr}.store-list{grid-template-columns:1fr 1fr}}
 @media(min-width:1060px){#plan-b .days{grid-template-columns:repeat(3,minmax(0,1fr))}footer .wrap{display:flex;justify-content:space-between;gap:1rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
