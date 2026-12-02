@@ -11,8 +11,7 @@ const places = [
   ['boardwalk', 'Boardwalk Winter Wonderland', 'Holiday lights and festive decorations at the Santa Cruz Beach Boardwalk. Saturday, December 12, noon–7 pm. Free admission.', 'Santa Cruz Beach Boardwalk Santa Cruz CA', 'https://beachboardwalk.com/winter-wonderland/'],
   ['bad-animal', 'Bad Animal', 'Independent bookshop, wine bar and dinner candidate. Check the restaurant’s current service and menu.', 'Bad Animal Santa Cruz', 'https://www.badanimalbooks.com/'],
   ['avanti', 'Avanti', 'Seasonal Italian cooking on the Westside. A Saturday dinner candidate. Check the menu, hours and availability.', 'Avanti Restaurant Santa Cruz', 'https://www.avantisantacruz.com/'],
-  ['venus', 'Venus Spirits Cocktails & Kitchen | Westside', 'Booked for Saturday, December 12 at 12:30 pm for two, in the indoor dining room. Craft cocktails and Californian food at 200 High Road.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside'],
-  ['outlets', 'San Francisco Premium Outlets', 'Sunday’s Livermore stop. Use the directory and deals links to plan your round of shops.', '2774 Livermore Outlets Drive Livermore CA', 'https://www.premiumoutlets.com/outlet/san-francisco/stores']
+  ['venus', 'Venus Spirits Cocktails & Kitchen | Westside', 'Booked for Saturday, December 12 at 12:30 pm for two, in the indoor dining room. Craft cocktails and Californian food at 200 High Road.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside']
 ];
 const windsor = maps('Windsor CA');
 const arrival = maps('Santa Cruz CA');
