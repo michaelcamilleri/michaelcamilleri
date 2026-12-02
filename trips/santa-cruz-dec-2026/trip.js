@@ -1,7 +1,7 @@
 const maps = destination => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(destination);
 const places = [
   ['hotel', 'Hotel Paradox, Autograph Collection', 'Booked · 611 Ocean Street, Santa Cruz. Standard check-in starts at 4 pm and checkout is by noon. Marriott lists a $75 pet fee per stay.', '611 Ocean Street Santa Cruz CA', 'https://www.marriott.com/en-us/hotels/sjcak-hotel-paradox-autograph-collection/overview/'],
-  ['equator', 'Equator Coffees', 'Coffee and a pastry on the outbound drive. The downtown Mill Valley café is a candidate. Confirm the branch, parking and route.', 'Equator Coffees downtown Mill Valley', 'https://www.equatorcoffees.com/pages/downtown-mill-valley'],
+  ['endless-quest', 'Endless Quest Roasters', 'Small-batch specialty coffee and single-origin pour-overs at 47C Tamal Vista Blvd, Corte Madera, just off US-101. Saturday hours: 7 am–4 pm.', 'Endless Quest Roasters 47C Tamal Vista Blvd Corte Madera CA', 'https://www.endlessquestroasters.com/locations'],
   ['verve', 'Verve · 41st Avenue', 'The original café at 816 41st Avenue. Stop for a pour-over and take home some beans. Verve lists 7 am–6 pm daily.', '816 41st Avenue Santa Cruz CA', 'https://www.vervecoffee.com/pages/locations'],
   ['redwoods', 'Henry Cowell Redwoods', 'An old-growth grove walk. Dogs can use select trails, but the Redwood Grove Loop excludes pets. Check trail notices before going.', 'Henry Cowell Redwoods State Park day use area Felton', 'https://www.parks.ca.gov/?page_id=546'],
   ['madson', 'Madson Wines', 'Westside tasting room at 328 Ingalls Street, Suite G. The winery lists Saturday hours of noon–8 pm and a five-wine flight for $30 per person. Reservations are recommended.', '328 Ingalls Street Suite G Santa Cruz CA', 'https://www.madsonwines.com/visit-1'],
@@ -32,7 +32,7 @@ const plans = [
     days: [
       ['Saturday', 'December 5', [
         ['9:00 am', 'Leave Windsor', arrival],
-        ['10:00 am', 'Coffee and pastry at Equator', '#equator', 'Mill Valley branch to confirm'],
+        ['10:00 am', 'Coffee at Endless Quest Roasters', '#endless-quest', 'Corte Madera · just off US-101'],
         ['12:30–1:00 pm', 'Arrive in Santa Cruz'],
         ['1:00 pm', 'Lunch', null, 'Restaurant to choose'],
         ['2:15 pm', 'Wine tasting at Madson Wines', '#madson', 'Appointment to confirm'],
