@@ -28,13 +28,13 @@ const sundayAfternoon = [
 const plans = [
   {
     id: 'a',
-    note: 'One hotel night and no Friday rush-hour drive. Saturday is tighter and the redwoods are best saved for another trip.',
+    note: 'One hotel night and no Friday rush-hour drive. Pack on Friday evening for an early Saturday departure and a relaxed morning on the coast.',
     days: [
       ['Saturday', 'December 5', [
-        ['9:00 am', 'Leave Windsor', arrival],
-        ['10:00 am', 'Coffee at Endless Quest Roasters', '#endless-quest', 'Corte Madera · just off US-101'],
-        ['12:30–1:00 pm', 'Arrive in Santa Cruz'],
-        ['1:00 pm', 'Lunch', null, 'Restaurant to choose'],
+        ['7:30 am', 'Leave Windsor', arrival, 'Pack everything on Friday evening'],
+        ['8:30 am', 'Coffee at Endless Quest Roasters', '#endless-quest', 'Corte Madera · just off US-101'],
+        ['11:00–11:30 am', 'Arrive in Santa Cruz', null, 'Estimated arrival; explore downtown or the waterfront before lunch'],
+        ['12:00 pm', 'Lunch', null, 'Restaurant to choose'],
         ['2:15 pm', 'Wine tasting at Madson Wines', '#madson', 'Appointment to confirm'],
         ['3:30 pm', 'Drop bags if available', '#hotel', 'Standard check-in starts at 4 pm. Check in after the walk if needed.'],
         ['4:00 pm', 'Walk West Cliff Drive', '#west-cliff'],
