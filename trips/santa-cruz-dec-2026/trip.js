@@ -21,7 +21,7 @@ const cocktails = ['9:30 pm', 'Optional cocktails', '#venus'];
 const sundayAfternoon = [
   ['10:15 am', 'Check out and depart', '#hotel'],
   ['Noon', 'Livermore outlets', '#shopping'],
-  ['1:30 pm', 'Lunch at or near the outlets'],
+  ['1:30 pm', 'Lunch at Republic Square', '#outlet-lunch', 'Across from the outlets; choose on the day'],
   ['4:00 pm', 'Leave for Windsor', windsor],
   ['6:00–6:30 pm', 'Estimated arrival home']
 ];
@@ -89,7 +89,10 @@ const shopping = [
   ['Max Mara', 'Wool coats, elegant tailoring and knitwear'],
   ['Sandro and Maje', 'Parisian dresses, jackets and smart-casual pieces'],
   ['Stuart Weitzman', 'Boots, elegant heels and leather shoes'],
-  ['Tory Burch', 'Handbags, flats and accessories'],
+  ['Furla', 'Italian leather handbags'],
+  ['Gucci', 'Leather goods, loafers and understated accessories'],
+  ['Jimmy Choo', 'Elegant heels, evening shoes and boots'],
+  ['Prada', 'Shoes, bags and clothing for both of us'],
   ['Longchamp', 'Everyday handbags and travel bags'],
   ['Zwilling and Le Creuset', 'Optional cookware browse']
 ];
