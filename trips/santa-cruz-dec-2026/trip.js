@@ -102,15 +102,15 @@ for (const {id, note, days} of plans) {
     <div class="days">${days.map(([day, date, entries]) => `
       <article class="day"><header><h3>${day}</h3><span>${date}</span></header>
       <ol class="timeline">${entries.map(([time, title, href, detail]) => `
-        <li><span class="time">${time}</span><div>${href ? `<a href="${href}">${title}</a>` : title}${detail ? `<small>${detail}</small>` : ''}</div></li>
+        <li><span class="time">${time}</span><div>${href ? `<a href="${href}"${/^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${title}</a>` : title}${detail ? `<small>${detail}</small>` : ''}</div></li>
       `).join('')}</ol></article>
     `).join('')}</div>`;
 }
 
 document.querySelector('#place-cards').innerHTML = places.map(([id, name, description, destination, official]) => `
   <article id="${id}" class="card"><h3>${name}</h3><p>${description}</p>
-  <div class="links"><a href="${maps(destination)}" aria-label="Directions to ${name}">Directions</a>
-  ${official ? `<a href="${official}" aria-label="Official website for ${name}">Official site</a>` : ''}</div></article>
+  <div class="links"><a href="${maps(destination)}" target="_blank" rel="noopener noreferrer" aria-label="Directions to ${name}">Directions</a>
+  ${official ? `<a href="${official}" target="_blank" rel="noopener noreferrer" aria-label="Official website for ${name}">Official site</a>` : ''}</div></article>
 `).join('');
 
 const tabs = Array.from(document.querySelectorAll('[role=tab]'));
