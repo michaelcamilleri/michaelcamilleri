@@ -15,8 +15,8 @@ const places = [
 ];
 const windsor = maps('Windsor CA');
 const arrival = maps('Santa Cruz CA');
-const sunset = ['4:30 pm', 'Sunset by the beach or wharf (4:52 pm)', '#winter-wonderland'];
-const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', '#winter-wonderland', 'Holiday lights and festive stroll; open until 7 pm'];
+const sunset = ['4:30 pm', 'Sunset by the beach or wharf (4:52 pm)'];
+const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', null, 'Holiday lights and festive stroll; open until 7 pm'];
 const cocktails = ['9:30 pm', 'Optional cocktails', '#venus'];
 const sundayAfternoon = [
   ['10:15 am', 'Check out and depart', '#hotel'],
