@@ -17,7 +17,7 @@ const windsor = maps('Windsor CA');
 const arrival = maps('Santa Cruz CA');
 const sunset = ['4:30 pm', 'Sunset by the beach or wharf (4:52 pm)'];
 const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', '#boardwalk', 'Holiday lights and festive stroll; open until 7 pm'];
-const cocktails = ['10:00 pm', 'Cocktails at The Alley-Oop', '#alley-oop', 'Optional · approximately 20–25 minutes on foot from the hotel'];
+const cocktails = ['10:00 pm', 'Cocktails at The Alley-Oop', '#alley-oop', 'Optional · 20–25 minutes on foot from the hotel. Alternatively, Solaire Bar at Hotel Paradox is open until 11 pm.'];
 const sundayAfternoon = [
   ['10:15 am', 'Check out and depart', '#hotel'],
   ['Noon', 'Livermore outlets', '#shopping'],
