@@ -9,15 +9,15 @@ const places = [
   ['bridges', 'Natural Bridges State Beach', 'Sea arch and seasonal monarchs. The park closes at sunset.', 'Natural Bridges State Beach Santa Cruz', 'https://www.parks.ca.gov/?page_id=541'],
   ['west-cliff', 'West Cliff Drive', 'Coastal promenade and surfing views. Try the Steamer Lane overlook for surfing views.', 'Steamer Lane Santa Cruz CA'],
   ['boardwalk', 'Boardwalk Winter Wonderland', 'Holiday lights and festive decorations at the Santa Cruz Beach Boardwalk. Saturday, December 12, noon–7 pm. Free admission.', 'Santa Cruz Beach Boardwalk Santa Cruz CA', 'https://beachboardwalk.com/winter-wonderland/'],
-  ['bad-animal', 'Bad Animal', 'Independent bookshop, wine bar and dinner candidate. Check the restaurant’s current service and menu.', 'Bad Animal Santa Cruz', 'https://www.badanimalbooks.com/'],
-  ['avanti', 'Avanti', 'Seasonal Italian cooking on the Westside. A Saturday dinner candidate. Check the menu, hours and availability.', 'Avanti Restaurant Santa Cruz', 'https://www.avantisantacruz.com/'],
+  ['mentone', 'Mentone', 'David Kinch’s French and Italian Riviera-inspired restaurant at 174 Aptos Village Way. Saturday dinner planned; reservation to confirm.', '174 Aptos Village Way Aptos CA', 'https://www.mentonerestaurant.com/'],
+  ['alley-oop', 'The Alley-Oop', 'Intimate New Orleans-inspired cocktail lounge at 320 Cedar Street, off Jazz Alley. Approximately 20–25 minutes on foot from Hotel Paradox. Open nightly 5 pm–midnight.', 'The Alley-Oop 320 Cedar Street Santa Cruz CA', 'https://www.jazzalleylounge.com/'],
   ['venus', 'Venus Spirits Cocktails & Kitchen | Westside', 'Booked for Saturday, December 12 at 12:30 pm for two, in the indoor dining room. Craft cocktails and Californian food at 200 High Road.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside']
 ];
 const windsor = maps('Windsor CA');
 const arrival = maps('Santa Cruz CA');
 const sunset = ['4:30 pm', 'Sunset by the beach or wharf (4:52 pm)'];
 const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', '#boardwalk', 'Holiday lights and festive stroll; open until 7 pm'];
-const cocktails = ['9:30 pm', 'Optional cocktails', null, 'Venue to choose'];
+const cocktails = ['10:00 pm', 'Cocktails at The Alley-Oop', '#alley-oop', 'Optional · approximately 20–25 minutes on foot from the hotel'];
 const sundayAfternoon = [
   ['10:15 am', 'Check out and depart', '#hotel'],
   ['Noon', 'Livermore outlets', '#shopping'],
@@ -40,7 +40,7 @@ const plans = [
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
         ['4:00 pm', 'Check in at Hotel Paradox', '#hotel', 'If running late, head straight to the waterfront and check in later'],
         sunset, winterWonderland,
-        ['7:45 pm', 'Dinner', '#bad-animal', 'Bad Animal or Avanti are candidates'],
+        ['7:45 pm', 'Dinner at Mentone', '#mentone', 'Reservation to confirm'],
         cocktails
       ]],
       ['Sunday', 'December 13', [
@@ -68,7 +68,7 @@ const plans = [
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
         ['3:30 pm', 'Relax at Hotel Paradox or explore downtown', '#hotel'],
         sunset, winterWonderland,
-        ['7:45 pm', 'Dinner', '#avanti', 'Avanti or Bad Animal are candidates'],
+        ['7:45 pm', 'Dinner at Mentone', '#mentone', 'Reservation to confirm'],
         cocktails
       ]],
       ['Sunday', 'December 13', [
