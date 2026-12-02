@@ -80,13 +80,13 @@ const plans = [
   }
 ];
 const shopping = [
-  ['boss', 'BOSS', 'Charcoal wool suit · $250–350'],
-  ['ferragamo', 'Ferragamo', 'Black leather Oxfords or classic loafers · $300–450'],
-  ['zegna', 'Zegna', 'Understated wool trousers or knitwear · $200–400'],
-  ['tods', 'Tod’s', 'Dark brown suede loafers · $200–350'],
-  ['knit', 'Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount'],
-  ['tailoring', 'Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics'],
-  ['cookware', 'Zwilling and Le Creuset', 'Optional cookware browse']
+  ['BOSS', 'Charcoal wool suit'],
+  ['Ferragamo', 'Black leather Oxfords or classic loafers'],
+  ['Zegna', 'Understated wool trousers or knitwear'],
+  ['Tod’s', 'Dark brown suede loafers'],
+  ['Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount'],
+  ['Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics'],
+  ['Zwilling and Le Creuset', 'Optional cookware browse']
 ];
 
 for (const {id, note, days} of plans) {
@@ -126,16 +126,6 @@ tabs.forEach((tab, index) => {
   });
 });
 
-document.querySelector('#shopping-list').innerHTML = shopping.map(([id, name, detail]) => `
-  <li><label><input type="checkbox" value="${id}"><span><strong>${name}</strong><small>${detail}</small></span></label></li>
+document.querySelector('#shopping-list').innerHTML = shopping.map(([name, detail]) => `
+  <li><strong>${name}</strong><small>${detail}</small></li>
 `).join('');
-for (const item of document.querySelectorAll('#shopping-list input')) {
-  const key = 'santa-cruz-shopping-' + item.value;
-  try { item.checked = localStorage.getItem(key) === 'checked'; } catch {}
-  item.addEventListener('change', () => {
-    try {
-      if (item.checked) localStorage.setItem(key, 'checked');
-      else localStorage.removeItem(key);
-    } catch {}
-  });
-}
