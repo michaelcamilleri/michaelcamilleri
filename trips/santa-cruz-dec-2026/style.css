@@ -24,7 +24,7 @@ figure img{display:block;width:100%;height:clamp(235px,43vw,505px);object-fit:co
 figcaption{font-size:.875rem;color:var(--muted);text-align:right;margin-top:.32rem}
 .strip{background:var(--green)}
 .facts{display:flex;gap:1rem 2rem;flex-wrap:wrap;padding-block:1rem}
-.facts div{flex:1 0 125px}.facts .eyebrow{display:block;margin-bottom:.15rem}.facts a{font:500 1.17rem var(--serif)}
+.facts div{flex:1 0 125px}.facts .eyebrow{display:block;margin-bottom:.15rem}.facts a,.facts .fact-value{font:500 1.17rem var(--serif)}
 .section{padding-block:2.75rem;scroll-margin-top:.5rem}
 .lede{max-width:46rem;color:var(--muted);margin-bottom:1.35rem}
 .tabs{display:flex;gap:.55rem;margin-bottom:1.25rem}
