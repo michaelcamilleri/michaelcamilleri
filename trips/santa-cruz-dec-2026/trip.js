@@ -10,14 +10,14 @@ const places = [
   ['west-cliff', 'West Cliff Drive', 'Coastal promenade and surfing views. Try the Steamer Lane overlook for surfing views.', 'Steamer Lane Santa Cruz CA'],
   ['bad-animal', 'Bad Animal', 'Independent bookshop, wine bar and dinner candidate. Check the restaurant’s current service and menu.', 'Bad Animal Santa Cruz', 'https://www.badanimalbooks.com/'],
   ['avanti', 'Avanti', 'Seasonal Italian cooking on the Westside. A Saturday dinner candidate. Check the menu, hours and availability.', 'Avanti Restaurant Santa Cruz', 'https://www.avantisantacruz.com/'],
-  ['venus', 'Venus Spirits', 'Craft cocktails and food at the Westside kitchen, 200 High Road. Check hours for a late stop.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside'],
+  ['venus', 'Venus Spirits Cocktails & Kitchen | Westside', 'Booked for Saturday, December 12 at 12:30 pm for two, in the indoor dining room. Craft cocktails and Californian food at 200 High Road.', '200 High Road Santa Cruz CA', 'https://www.venusspirits.com/vsckwestside'],
   ['outlets', 'San Francisco Premium Outlets', 'Sunday’s Livermore stop. Use the directory and deals links to plan your round of shops.', '2774 Livermore Outlets Drive Livermore CA', 'https://www.premiumoutlets.com/outlet/san-francisco/stores']
 ];
 const windsor = maps('Windsor CA');
 const arrival = maps('Santa Cruz CA');
 const sunset = ['4:30 pm', 'Sunset by the beach or wharf (4:52 pm)'];
 const winterWonderland = ['5:30 pm', 'Boardwalk Winter Wonderland', null, 'Holiday lights and festive stroll; open until 7 pm'];
-const cocktails = ['9:30 pm', 'Optional cocktails', '#venus'];
+const cocktails = ['9:30 pm', 'Optional cocktails', null, 'Venue to choose'];
 const sundayAfternoon = [
   ['10:15 am', 'Check out and depart', '#hotel'],
   ['Noon', 'Livermore outlets', '#shopping'],
@@ -36,7 +36,7 @@ const plans = [
         ['11:00–11:30 am', 'Arrive in Santa Cruz', null, 'Estimated arrival'],
         ['11:30 am', 'Scenic drive along West Cliff Drive', '#west-cliff'],
         ['Noon', 'Natural Bridges and monarch butterflies', '#bridges', 'Short visit if time permits; sightings are not guaranteed'],
-        ['12:30 pm', 'Lunch', null, 'Choose somewhere on the Westside near Madson'],
+        ['12:30 pm', 'Lunch at Venus Spirits', '#venus', 'Booked for two · indoor dining room'],
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
         ['4:00 pm', 'Check in at Hotel Paradox', '#hotel', 'If running late, head straight to the waterfront and check in later'],
         sunset, winterWonderland,
@@ -64,7 +64,7 @@ const plans = [
         ['9:30 am', 'Henry Cowell Redwoods', '#redwoods'],
         ['11:15 am', 'Scenic drive along West Cliff Drive', '#west-cliff'],
         ['11:45 am', 'Natural Bridges and monarch butterflies', '#bridges', 'Allow 30–45 minutes; sightings are not guaranteed'],
-        ['12:30 pm', 'Lunch', null, 'Choose somewhere on the Westside near Madson'],
+        ['12:30 pm', 'Lunch at Venus Spirits', '#venus', 'Booked for two · indoor dining room'],
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
         ['3:30 pm', 'Relax at Hotel Paradox or explore downtown', '#hotel'],
         sunset, winterWonderland,
