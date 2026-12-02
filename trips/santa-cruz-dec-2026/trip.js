@@ -80,20 +80,20 @@ const plans = [
   }
 ];
 const shopping = [
-  ['BOSS', 'Charcoal wool suit'],
-  ['Ferragamo', 'Black leather Oxfords or classic loafers'],
-  ['Zegna', 'Understated wool trousers or knitwear'],
-  ['Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount'],
-  ['Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics'],
-  ['Max Mara', 'Wool coats, elegant tailoring and knitwear'],
-  ['Sandro and Maje', 'Parisian dresses, jackets and smart-casual pieces'],
-  ['Stuart Weitzman', 'Boots, elegant heels and leather shoes'],
-  ['Furla', 'Italian leather handbags'],
-  ['Gucci', 'Leather goods, loafers and understated accessories'],
-  ['Jimmy Choo', 'Elegant heels, evening shoes and boots'],
-  ['Prada', 'Shoes, bags and clothing for both of us'],
-  ['Longchamp', 'Everyday handbags and travel bags'],
-  ['Zwilling and Le Creuset', 'Optional cookware browse']
+  ['BOSS', 'Charcoal wool suit', 'For him'],
+  ['Ferragamo', 'Black leather Oxfords or classic loafers', 'For him'],
+  ['Zegna', 'Understated wool trousers or knitwear', 'For him'],
+  ['Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount', 'For him'],
+  ['Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics', 'For him'],
+  ['Max Mara', 'Wool coats, elegant tailoring and knitwear', 'For her'],
+  ['Sandro and Maje', 'Parisian dresses, jackets and smart-casual pieces', 'For her'],
+  ['Stuart Weitzman', 'Boots, elegant heels and leather shoes', 'For her'],
+  ['Furla', 'Italian leather handbags', 'For her'],
+  ['Gucci', 'Leather goods, loafers and understated accessories', 'For both'],
+  ['Jimmy Choo', 'Elegant heels, evening shoes and boots', 'For her'],
+  ['Prada', 'Shoes, bags and clothing for both of us', 'For both'],
+  ['Longchamp', 'Everyday handbags and travel bags', 'For her'],
+  ['Zwilling and Le Creuset', 'Optional cookware browse', 'For both']
 ];
 
 for (const {id, note, days} of plans) {
@@ -133,6 +133,6 @@ tabs.forEach((tab, index) => {
   });
 });
 
-document.querySelector('#shopping-list').innerHTML = shopping.map(([name, detail]) => `
-  <li><strong>${name}</strong><small>${detail}</small></li>
+document.querySelector('#shopping-list').innerHTML = shopping.map(([name, detail, audience]) => `
+  <li><div class="store-heading"><strong>${name}</strong><span class="store-audience">${audience}</span></div><small>${detail}</small></li>
 `).join('');
