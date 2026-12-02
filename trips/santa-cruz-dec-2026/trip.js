@@ -57,16 +57,16 @@ const plans = [
       ['Friday', 'December 11', [
         ['4:00 pm', 'Leave Windsor', arrival],
         ['7:30–8:30 pm', 'Arrive and check in at Hotel Paradox', '#hotel', 'Traffic permitting'],
-        ['Afterwards', 'Casual dinner and a drink', null, 'Check kitchen closing times']
+        ['Afterwards', 'Casual dinner and a drink', null, 'Check kitchen closing times', true]
       ]],
       ['Saturday', 'December 12', [
         ['8:30 am', 'Coffee and breakfast at Verve', '#verve'],
-        ['9:30 am', 'Henry Cowell Redwoods', '#redwoods'],
+        ['9:30 am', 'Henry Cowell Redwoods', '#redwoods', null, true],
         ['11:15 am', 'Scenic drive along West Cliff Drive', '#west-cliff'],
         ['11:45 am', 'Natural Bridges and monarch butterflies', '#bridges', 'Allow 30–45 minutes; sightings are not guaranteed'],
         ['12:30 pm', 'Lunch at Venus Spirits', '#venus', 'Booked for two · indoor dining room'],
         ['2:00 pm', 'Wine tasting at Madson Wines', '#madson', 'Booked'],
-        ['3:30 pm', 'Relax at Hotel Paradox or explore downtown', '#hotel'],
+        ['3:30 pm', 'Relax at Hotel Paradox or explore downtown', '#hotel', null, true],
         sunset, winterWonderland,
         ['7:45 pm', 'Dinner at Mentone', '#mentone', 'Booked for two'],
         cocktails
@@ -99,10 +99,11 @@ const shopping = [
 for (const {id, note, days} of plans) {
   document.querySelector('#plan-' + id).innerHTML = `
     <p class="plan-note">${note}</p>
+    ${id === 'b' ? '<p class="extra-key"><span aria-hidden="true"></span> Extra experiences with two nights</p>' : ''}
     <div class="days">${days.map(([day, date, entries]) => `
       <article class="day"><header><h3>${day}</h3><span>${date}</span></header>
-      <ol class="timeline">${entries.map(([time, title, href, detail]) => `
-        <li><span class="time">${time}</span><div>${href ? `<a href="${href}"${/^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${title}</a>` : title}${detail ? `<small>${detail}</small>` : ''}</div></li>
+      <ol class="timeline">${entries.map(([time, title, href, detail, extra]) => `
+        <li${extra ? ' class="extra-experience"' : ''}><span class="time">${time}</span><div>${href ? `<a href="${href}"${/^https?:\/\//i.test(href) ? ' target="_blank" rel="noopener noreferrer"' : ''}>${title}</a>` : title}${detail ? `<small>${detail}</small>` : ''}${extra ? '<span class="visually-hidden"> (Two-night exclusive)</span>' : ''}</div></li>
       `).join('')}</ol></article>
     `).join('')}</div>`;
 }
