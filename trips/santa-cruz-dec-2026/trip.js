@@ -86,6 +86,11 @@ const shopping = [
   ['Tod’s', 'Dark brown suede loafers'],
   ['Loro Piana and Brunello Cucinelli', 'Understated knitwear if there’s an exceptional discount'],
   ['Armani, Burberry and Theory', 'Optional tailoring, wool coats and smart-casual basics'],
+  ['Max Mara', 'Wool coats, elegant tailoring and knitwear'],
+  ['Sandro and Maje', 'Parisian dresses, jackets and smart-casual pieces'],
+  ['Stuart Weitzman', 'Boots, elegant heels and leather shoes'],
+  ['Tory Burch', 'Handbags, flats and accessories'],
+  ['Longchamp', 'Everyday handbags and travel bags'],
   ['Zwilling and Le Creuset', 'Optional cookware browse']
 ];
 
