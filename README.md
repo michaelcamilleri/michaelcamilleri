@@ -5,10 +5,10 @@
 ### Software Engineer · 20+ years building for the web
 **Java • Payments • Travel • Independent products**
 
-[![Website](https://img.shields.io/badge/Website-michaelcamilleri.net-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://michaelcamilleri.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mcamilleri-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mcamilleri)<br/>
-[![Email](https://img.shields.io/badge/Email-hello@michaelcamilleri.net-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@michaelcamilleri.net)
-[![GitHub](https://img.shields.io/badge/GitHub-michaelcamilleri-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/michaelcamilleri)
+[![Website](./assets/profile-badges/website-detail.svg)](https://michaelcamilleri.net)
+[![LinkedIn](./assets/profile-badges/linkedin-detail.svg)](https://linkedin.com/in/mcamilleri)<br/>
+[![Email](./assets/profile-badges/email-detail.svg)](mailto:hello@michaelcamilleri.net)
+[![GitHub](./assets/profile-badges/github-detail.svg)](https://github.com/michaelcamilleri)
 
 </div>
 
@@ -36,28 +36,28 @@ Over 20 years of coding experience, with a soft spot for clean UI, clear communi
 ---
 
 ### Languages & Frameworks
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Java](./assets/profile-badges/java.svg)
+![Python](./assets/profile-badges/python.svg)
+![TypeScript](./assets/profile-badges/typescript.svg)
+![Spring Boot](./assets/profile-badges/spring-boot.svg)
+![Next.js](./assets/profile-badges/next-js.svg)
 
 ### Infrastructure & Cloud
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Terraform](./assets/profile-badges/terraform.svg)
+![Kubernetes](./assets/profile-badges/kubernetes.svg)
+![Docker](./assets/profile-badges/docker.svg)
+![AWS](./assets/profile-badges/aws.svg)
+![Ansible](./assets/profile-badges/ansible.svg)
 
 ### Data
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
+![MySQL](./assets/profile-badges/mysql.svg)
+![Snowflake](./assets/profile-badges/snowflake.svg)
+![Apache Airflow](./assets/profile-badges/apache-airflow.svg)
 
 ### Domains
-![Payments](https://img.shields.io/badge/Payments-00A86B?style=for-the-badge&logo=stripe&logoColor=white)
-![3D Secure](https://img.shields.io/badge/3D_Secure-0052CC?style=for-the-badge&logo=visa&logoColor=white)
-![Network Certifications](https://img.shields.io/badge/Network_Certified-Visa_%7C_Mastercard_%7C_Amex-1A1F71?style=for-the-badge)
+![Payments](./assets/profile-badges/payments.svg)
+![3D Secure](./assets/profile-badges/3d-secure.svg)
+![Network Certifications](./assets/profile-badges/network-certifications-detail.svg)
 
 ---
 
@@ -75,8 +75,8 @@ When not at a keyboard: food, wine, travel, wrangling a French bulldog named Gas
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://michaelcamilleri.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mcamilleri)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@michaelcamilleri.net)
+[![Website](./assets/profile-badges/website.svg)](https://michaelcamilleri.net)
+[![LinkedIn](./assets/profile-badges/linkedin.svg)](https://linkedin.com/in/mcamilleri)
+[![Email](./assets/profile-badges/email.svg)](mailto:hello@michaelcamilleri.net)
 
 </div>
