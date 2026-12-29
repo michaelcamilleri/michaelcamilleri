@@ -36,20 +36,28 @@
       display: none;
     }
 
-    .project-card:nth-child(3)::before {
+    .project-card:nth-child(3)::after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 4h20L12 14 2 4ZM7 9h10M12 14v7M7 21h10'/%3E%3C/svg%3E");
+    }
+
+    .project-card:nth-child(4)::after {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7h18l-4-4M21 17H3l4 4'/%3E%3C/svg%3E");
+    }
+
+    .project-card:nth-child(5)::before {
       background: linear-gradient(135deg, var(--green), var(--cyan));
     }
 
-    .project-card:nth-child(3)::after {
+    .project-card:nth-child(5)::after {
       background-size: 36px 36px;
       background-image: url('/images/icon-house.svg');
     }
 
-    .project-card:nth-child(4)::before {
+    .project-card:nth-child(6)::before {
       background: linear-gradient(135deg, var(--green), var(--blue));
     }
 
-    .project-card:nth-child(4)::after {
+    .project-card:nth-child(6)::after {
       background-size: 28px 28px;
       background-image: url('/images/icon-terminal.svg');
     }
@@ -186,12 +194,22 @@
           <p>A personal wine cellar app for keeping track of bottles, storage, tasting notes, and what to drink next.</p>
           <span>Visit sideways.wine</span>
         </a>
-        <a class="project-card reveal-item" style="--reveal-delay: 180ms" href="https://pagesforrentals.com/" target="_blank" rel="noopener noreferrer">
+        <a class="project-card reveal-item" style="--reveal-delay: 180ms" href="https://mixologai.com/" target="_blank" rel="noopener noreferrer">
+          <h3>MixologAI</h3>
+          <p>A personal cocktail companion for discovering recipes, managing your home bar, and remembering what you enjoyed.</p>
+          <span>Visit mixologai.com</span>
+        </a>
+        <a class="project-card reveal-item" style="--reveal-delay: 240ms" href="https://www.instagram.com/transfer.brief/" target="_blank" rel="noopener noreferrer">
+          <h3>TransferBrief</h3>
+          <p>An automated football news platform that turns video updates into concise, shareable transfer stories.</p>
+          <span>View on Instagram</span>
+        </a>
+        <a class="project-card reveal-item" style="--reveal-delay: 300ms" href="https://pagesforrentals.com/" target="_blank" rel="noopener noreferrer">
           <h3><span style="font-weight:600">Pages</span><span style="font-weight:400">for</span><span style="font-weight:600">Rentals</span></h3>
           <p>Elegant property websites for hosts who want more trust, more control, and more direct bookings.</p>
           <span>Visit pagesforrentals.com</span>
         </a>
-        <a class="project-card reveal-item" style="--reveal-delay: 240ms" href="https://implementeurs.com/" target="_blank" rel="noopener noreferrer">
+        <a class="project-card reveal-item" style="--reveal-delay: 360ms" href="https://implementeurs.com/" target="_blank" rel="noopener noreferrer">
           <h3>Implementeurs</h3>
           <p>The little software umbrella for experiments, web products, and useful things that deserve to exist.</p>
           <span>Visit implementeurs.com</span>
